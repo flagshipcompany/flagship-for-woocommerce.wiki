@@ -15,10 +15,11 @@ helper methods:
 * [wp_remote_request](https://codex.wordpress.org/Function_Reference/wp_remote_request)() - Retrieves a URL using either the default GET or a custom HTTP method (should be caps) that you specify.
 
 json response example:
-
+```php
     $url      = 'http://example.org/api';
     $response = wp_remote_get( esc_url_raw( $url ) );
 
     /* Will result in $api_response being an array of data,
     parsed from the JSON response of the API listed above */
     $api_response = json_decode( wp_remote_retrieve_body( $response ), true );
+```
