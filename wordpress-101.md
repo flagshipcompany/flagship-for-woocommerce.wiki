@@ -1,12 +1,27 @@
 ## [HTTP API](https://codex.wordpress.org/HTTP_API) (request to remote URLs) ##
 example
+```php
+$response = wp_remote_post( $url, array(
+	'method' => 'POST',
+	'timeout' => 45,
+	'redirection' => 5,
+	'httpversion' => '1.0',
+	'blocking' => true,
+	'headers' => array(),
+	'body' => array( 'username' => 'bob', 'password' => '1234xyz' ),
+	'cookies' => array()
+    )
+);
 
-    $url = 'http://httpbin.org/get?a=b&c=d';
-    $args = array(
-        'headers' => array( "Content-type" => "application/json" )
-    );
-    $response = wp_remote_get( $url, $args );
-    $body = wp_remote_retrieve_body( $response );
+if ( is_wp_error( $response ) ) {
+   $error_message = $response->get_error_message();
+   echo "Something went wrong: $error_message";
+} else {
+   echo 'Response:<pre>';
+   print_r( $response );
+   echo '</pre>';
+}
+```
 
 helper methods:
 * [wp_remote_get](https://codex.wordpress.org/Function_Reference/wp_remote_get)() - Retrieves a URL using the GET HTTP method.
@@ -16,10 +31,8 @@ helper methods:
 
 json response example:
 ```php
-    $url      = 'http://example.org/api';
-    $response = wp_remote_get( esc_url_raw( $url ) );
+$url      = 'http://example.org/api';
+$response = wp_remote_get( esc_url_raw( $url ) );
 
-    /* Will result in $api_response being an array of data,
-    parsed from the JSON response of the API listed above */
-    $api_response = json_decode( wp_remote_retrieve_body( $response ), true );
+$api_response = json_decode( wp_remote_retrieve_body( $response ), true );
 ```
