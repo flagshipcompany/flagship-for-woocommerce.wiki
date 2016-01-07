@@ -36,3 +36,11 @@ $response = wp_remote_get( esc_url_raw( $url ) );
 
 $api_response = json_decode( wp_remote_retrieve_body( $response ), true );
 ```
+
+other helper functions:
+
+* wp_remote_retrieve_body() - Retrieves just the body from the response.
+* wp_remote_retrieve_header() - Gives you a single HTTP header based on name from the response.
+* wp_remote_retrieve_headers() - Returns all of the HTTP headers in an array for processing.
+* wp_remote_retrieve_response_code() - Gives you the number for the HTTP response. This should be 200, but could be 4xx or even 3xx on failure.
+* wp_remote_retrieve_response_message() - Returns the response message based on the response code.
