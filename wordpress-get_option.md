@@ -1,0 +1,1 @@
+[get_option](https://codex.wordpress.org/Option_Reference)( $option, $default )
