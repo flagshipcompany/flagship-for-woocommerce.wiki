@@ -32,10 +32,12 @@ helper methods:
 json response example:
 ```php
 $url      = 'http://example.org/api';
-$response = wp_remote_get( [esc_url_raw](https://codex.wordpress.org/Function_Reference/esc_url_raw)( $url ) );
+$response = wp_remote_get( esc_url_raw( $url ) );
 
 $api_response = json_decode( wp_remote_retrieve_body( $response ), true );
 ```
+
+*** [esc_url_raw](https://codex.wordpress.org/Function_Reference/esc_url_raw)
 
 other helper functions:
 
