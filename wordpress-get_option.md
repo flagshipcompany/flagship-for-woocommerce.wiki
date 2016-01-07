@@ -1,1 +1,1 @@
-[get_option](https://codex.wordpress.org/Option_Reference)( $option, $default )
+[get_option](https://codex.wordpress.org/Option_Reference)( $option, $default_value_if_not_found )
