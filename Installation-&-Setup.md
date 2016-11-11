@@ -13,9 +13,9 @@
 - Having a **FlagShip Shipping API** access token. ([click here](https://auth.smartship.io/tokens/) to request an access token!)
 
 ## Before starting, make sure you have properly done all of the following steps:
-- Owning a WordPress site of administrator control
+- Owning a WordPress site with administrator control
 - Having **WooCommerce** Plugin _installed, activated, and configured_
-- Able to access WordPress installation's plugin file directories (If you are unaware of doing so, check this [youtube video](https://www.youtube.com/watch?v=WULIQioBnOE))
+- Able to access (FTP) WordPress installation's plugin directories (If you are unaware of doing so, check this [youtube video](https://www.youtube.com/watch?v=WULIQioBnOE))
 
 ## Installation Guide
 - Download flagship-for-woocommerce.zip zip archive;
@@ -41,7 +41,7 @@
 
 > To configure the settings per shipping zone, go through WooCommerce Settings > Shipping > Shipping Zones and click on each of the link entitled by "FlagShip Shipping". You may customize your settings per shipping zones. i.e. different FlagShip Shipping settings for different shipping zones. 
 
-> As of v1.0.5, sooner FlagShip Shipping were added to the target shipping zone, all global settings will be copied into that target shipping zone.
+> As of v1.0.5, sooner as if FlagShip Shipping were added to the target shipping zone, all global settings will be copied into that target shipping zone.
 
 **Lacking of shipping settings** per shipping zone may cause plugin to throw API warning such as
 
