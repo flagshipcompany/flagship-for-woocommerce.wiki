@@ -32,7 +32,11 @@
 
 - Click activate link under the title FlagShip WooCommerce Shipping
 
-> Ignore any notifiaction or warning and click settings link under the title FlagShip WooCommerce Shipping
+> Ignore any notification or warning and click settings link under the title FlagShip WooCommerce Shipping
+
+This is how the global settings of the plugin looks like:
+
+> ![screen shot 2017-06-30 at 11 34 45 am](https://user-images.githubusercontent.com/8826928/27742885-40f2e14e-5d88-11e7-8698-4e8b704a07b7.png)
 
 - Enable flagShip shipping by checking the checbox `Enable this shipping method`
 - Take some time to fill all of the settings. (Access Token is absolutely required. Otherwise, You won't be able to get discounted rate nor being able to print the shipping labels.)
@@ -54,6 +58,6 @@ This is how the shipping zones page might look like:
 
 This is how it might look like your own shipping zones' settings:
 
-> ![screen shot 2016-10-03 at 11 00 58 am](https://cloud.githubusercontent.com/assets/5373898/19042098/bbaabd94-8958-11e6-89d3-7aad04ded212.png)
+> ![screen shot 2017-06-30 at 11 38 47 am](https://user-images.githubusercontent.com/8826928/27743057-c4699702-5d88-11e7-8a24-d02044c5110e.png)
 
 - Don't forget to save the settings by clicking on `Save changes` button on the bottom of the page.
