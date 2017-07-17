@@ -22,13 +22,11 @@
 
 > Download Latest Release [Here](https://github.com/flagshipcompany/flagship-for-woocommerce/releases/latest), or browse all [historical releases](https://github.com/flagshipcompany/flagship-for-woocommerce/releases).
 
-- Unarchive the zip archive and upload the folder `flagship-for-woocomerce` to `/wp-content/plugins/`
-
-> ![image](https://cloud.githubusercontent.com/assets/5373898/13267492/8964cfc6-da4b-11e5-9104-6f2b668861fd.png)
-
 - Log in as admin on your WordPress website. Go to the dashboard. Then, go to plugins page (on left hand side navigation submenu).
 
 > ![image](https://cloud.githubusercontent.com/assets/5373898/13267802/243b6414-da4d-11e5-9fc6-ed6ae38f0e06.png)
+
+- Click on "Add New" and then "Upload plugin". Select the file you just downloaded (zip file) and upload it to the site.
 
 - Click activate link under the title FlagShip WooCommerce Shipping
 
