@@ -34,10 +34,13 @@
 
 This is how the global settings of the plugin looks like:
 
-> ![screen shot 2017-06-30 at 11 34 45 am](https://user-images.githubusercontent.com/8826928/27742885-40f2e14e-5d88-11e7-8698-4e8b704a07b7.png)
+> ![screen shot 2017-07-17 at 2 41 35 pm](https://user-images.githubusercontent.com/8826928/28284208-2cfeda16-6afe-11e7-9c01-871484d1e7ee.png)
+
+> ![screen shot 2017-07-17 at 2 41 51 pm](https://user-images.githubusercontent.com/8826928/28284244-4c3f4c1c-6afe-11e7-85c1-e2f913d9b4e8.png)
 
 - Enable flagShip shipping by checking the checbox `Enable this shipping method`
 - Take some time to fill all of the settings. (Access Token is absolutely required. Otherwise, You won't be able to get discounted rate nor being able to print the shipping labels.)
+- In the section `Parcel/Packaging`, there are four options to choose from for the packing of items into package boxes. If you choose FlagShip packing, you need to provide boxes with dimensions.
 
 > For WooCommerce v2.6.x or newer, you *must* additionally fill settings per each of shipping zones that had "FlagShip Shipping" as shipping method.
 
@@ -54,8 +57,8 @@ This is how the shipping zones page might look like:
 
 > ![capture all flagship shipping 100116](https://cloud.githubusercontent.com/assets/5373898/19041682/fa13c97e-8956-11e6-8907-df3f6728c1d1.png)
 
-This is how it might look like your own shipping zones' settings:
+This is how it might look like your own shipping zone's settings:
 
-> ![screen shot 2017-06-30 at 11 38 47 am](https://user-images.githubusercontent.com/8826928/27743057-c4699702-5d88-11e7-8a24-d02044c5110e.png)
+> ![screen shot 2017-07-17 at 2 49 07 pm](https://user-images.githubusercontent.com/8826928/28284546-4fb67d6a-6aff-11e7-8281-737a4bb29ed9.png)
 
 - Don't forget to save the settings by clicking on `Save changes` button on the bottom of the page.
