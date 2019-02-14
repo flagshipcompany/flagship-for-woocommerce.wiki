@@ -50,8 +50,7 @@ This is how the global settings of the plugin looks like:
 
 **Lacking of shipping settings** per shipping zone may cause plugin to throw API warning such as
 
-> ```FlagShip API Error:
-Missing `x-smartship-token` header or could not find a valid token or your company is banned or disabled. Flagship Shipping has some difficulty in retrieving the rates. Please contact site administrator for assistance.```
+> FlagShip API Error: Missing `x-smartship-token` header or could not find a valid token or your company is banned or disabled. Flagship Shipping has some difficulty in retrieving the rates. Please contact site administrator for assistance.
 
 This is how the shipping zones page might look like:
 
