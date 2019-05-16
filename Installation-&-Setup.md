@@ -2,20 +2,15 @@
 ### system requirements
 - minimum:
 
-> Requires PHP v5.3.2+ WordPress v4.4+ WooCommerce v2.5.5. For WooCommerce installation guide, please visit [woocommerce installation guide](https://docs.woothemes.com/document/installing-uninstalling-woocommerce/). 
-
-- recommended:
-
-> Works better with PHP v5.6.x+ WordPress v4.6.x+ WooCommerce v2.6.x+. 
+> Requires PHP v5.6+ WordPress v4.6+ WooCommerce v3.0+. For WooCommerce installation guide, please visit [woocommerce installation guide](https://docs.woothemes.com/document/installing-uninstalling-woocommerce/). 
 
 ### non-technical requirements
-- Owning an activated **FlagShip Account** ([click here](https://smartship.flagshipcompany.com/company/register) to register for a new one)
+- Owning an activated **FlagShip Account** (If not, you can sign up for one at: https://www.flagshipcompany.com/sign-up/)
 - Having a **FlagShip Shipping API** access token. ([click here](https://auth.smartship.io/tokens/) to request an access token!)
 
 ## Before starting, make sure you have properly done all of the following steps:
 - Owning a WordPress site with administrator control
 - Having **WooCommerce** Plugin _installed, activated, and configured_
-- Able to access (FTP) WordPress installation's plugin directories (If you are unaware of doing so, check this [youtube video](https://www.youtube.com/watch?v=WULIQioBnOE))
 
 ## Installation Guide
 - Download flagship-for-woocommerce.zip zip archive;
@@ -30,8 +25,6 @@
 
 - Click activate link under the title FlagShip WooCommerce Shipping
 
-> Ignore any notification or warning and click settings link under the title FlagShip WooCommerce Shipping
-
 This is how the global settings of the plugin looks like:
 
 > ![screen shot 2017-07-17 at 2 41 35 pm](https://user-images.githubusercontent.com/8826928/28284208-2cfeda16-6afe-11e7-9c01-871484d1e7ee.png)
@@ -42,11 +35,9 @@ This is how the global settings of the plugin looks like:
 - Take some time to fill all of the settings. (Access Token is absolutely required. Otherwise, You won't be able to get discounted rate nor being able to print the shipping labels.)
 - In the section `Parcel/Packaging`, there are four options to choose from for the packing of items into package boxes. If you choose FlagShip packing, you need to provide boxes with dimensions.
 
-> For WooCommerce v2.6.x or newer, you *must* additionally fill settings per each of shipping zones that had "FlagShip Shipping" as shipping method.
+> You *must* additionally fill settings per each of shipping zones that had "FlagShip Shipping" as shipping method.
 
 > To configure the settings per shipping zone, go through WooCommerce Settings > Shipping > Shipping Zones and click on each of the link entitled by "FlagShip Shipping". You may customize your settings per shipping zones. i.e. different FlagShip Shipping settings for different shipping zones. 
-
-> As of v1.0.5, sooner as if FlagShip Shipping were added to the target shipping zone, all global settings will be copied into that target shipping zone.
 
 **Lacking of shipping settings** per shipping zone may cause plugin to throw API warning such as
 
